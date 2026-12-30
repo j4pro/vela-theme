@@ -1,0 +1,28 @@
+{
+  "name": "vela-theme",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Build tooling for the Vela WooCommerce theme (not needed at runtime).",
+  "homepage": "https://github.com/j4pro/vela-theme#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/j4pro/vela-theme.git"
+  },
+  "bugs": {
+    "url": "https://github.com/j4pro/vela-theme/issues"
+  },
+  "author": "Junaid Javed <jj123dev@gmail.com> (https://github.com/j4pro)",
+  "license": "GPL-2.0-or-later",
+  "scripts": {
+    "build:css": "tailwindcss -i ./assets/src/app.css -o ./assets/css/app.css --minify",
+    "watch:css": "tailwindcss -i ./assets/src/app.css -o ./assets/css/app.css --watch",
+    "build:js": "esbuild ./assets/src/app.js --bundle=false --minify --target=es2019 --outfile=./assets/js/app.min.js",
+    "build": "npm run build:css && npm run build:js",
+    "sync:plugin-classes": "node bin/sync-plugin-classes.mjs"
+  },
+  "devDependencies": {
+    "@tailwindcss/forms": "0.5.9",
+    "esbuild": "0.24.2",
+    "tailwindcss": "3.4.17"
+  }
+}

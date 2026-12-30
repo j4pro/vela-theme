@@ -1,0 +1,13 @@
+.git
+.gitignore
+.gitattributes
+.distignore
+.github
+node_modules
+package.json
+package-lock.json
+tailwind.config.js
+assets/src
+bin
+docs
+cliff.toml

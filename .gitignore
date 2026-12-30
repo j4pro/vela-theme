@@ -1,0 +1,16 @@
+# Dependencies (npm install)
+node_modules/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Logs and caches
+*.log
+__pycache__/
+
+# Release archives (wp dist-archive)
+*.zip

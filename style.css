@@ -1,0 +1,19 @@
+/*
+Theme Name: Vela
+Theme URI: https://github.com/j4pro/vela-theme
+Author: Junaid Javed
+Author URI: https://github.com/j4pro
+Description: A crisp, modular WooCommerce storefront theme built from the Vela design system — white and cool-gray surfaces, electric cobalt accents, editorial product cards, a slide-over cart drawer, a single-page cart & checkout, a split-screen sign-in, and currency and language switchers. Built for speed (compiled CSS, self-hosted fonts, SVG icon sprite, no render-blocking JS), accessibility (WCAG 2.2 AA patterns, keyboard and screen-reader support), and SEO (semantic markup, Open Graph, JSON-LD).
+Version: 1.0.0
+Requires at least: 6.5
+Tested up to: 7.2
+Requires PHP: 8.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: vela
+Tags: e-commerce, woocommerce, custom-menu, custom-logo, featured-images, accessibility-ready, translation-ready, two-columns, right-sidebar
+WC requires at least: 8.5
+WC tested up to: 11.4
+*/
+
+/* All styles live in assets/css/app.css (compiled from assets/src/app.css with Tailwind). */

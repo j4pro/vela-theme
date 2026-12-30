@@ -1,0 +1,1960 @@
+# Copyright (C) 2026 Vela Commerce
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-30T09:29:02+00:00\n"
+"Project-Id-Version: Vela 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/vela\n"
+"X-Domain: vela\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Theme Name of the theme
+#: style.css:2
+msgid "Vela"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css:3
+msgid "https://example.com/vela"
+msgstr ""
+
+#. Description of the theme
+#: style.css:5
+msgid "A crisp, modular WooCommerce storefront theme built from the Vela design system — white and cool-gray surfaces, electric cobalt accents, editorial product cards, a slide-over cart drawer, a single-page bag & checkout, and a split-screen sign-in. Built for speed (compiled CSS, self-hosted fonts, SVG icon sprite, no render-blocking JS), accessibility (WCAG 2.2 AA patterns, keyboard and screen-reader support), and SEO (semantic markup, Open Graph, JSON-LD)."
+msgstr ""
+
+#. Author of the theme
+#: style.css:4
+msgid "Vela Commerce"
+msgstr ""
+
+#: 404.php:15
+msgid "We couldn’t find that page"
+msgstr ""
+
+#: 404.php:16
+msgid "The link may be broken or the product may have moved. Try searching the catalog instead."
+msgstr ""
+
+#: 404.php:18
+#: template-parts/header/auth-open.php:15
+#: template-parts/header/focused.php:21
+msgid "Back to Store"
+msgstr ""
+
+#: comments.php:14
+msgid "Comments"
+msgstr ""
+
+#. translators: %s count
+#: comments.php:19
+#, php-format
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] ""
+msgstr[1] ""
+
+#: footer.php:16
+msgid "Protected by 256-bit SSL encryption."
+msgstr ""
+
+#: footer.php:37
+#: template-parts/footer/site-footer.php:59
+msgid "Legal"
+msgstr ""
+
+#: header.php:20
+msgid "Skip to content"
+msgstr ""
+
+#: inc/assets.php:50
+msgid "Added to your cart"
+msgstr ""
+
+#: inc/assets.php:51
+msgid "Updating your cart…"
+msgstr ""
+
+#: inc/assets.php:52
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: inc/assets.php:53
+#, php-format
+msgid "Slide %1$s of %2$s"
+msgstr ""
+
+#: inc/assets.php:54
+msgid "Saved to your wishlist"
+msgstr ""
+
+#: inc/assets.php:55
+msgid "Removed from your wishlist"
+msgstr ""
+
+#: inc/assets.php:56
+msgid "Please enter a promo code."
+msgstr ""
+
+#: inc/assets.php:57
+msgid "Thanks! You are subscribed."
+msgstr ""
+
+#. translators: %s list of missing checkout fields
+#: inc/assets.php:59
+#, php-format
+msgid "Still needed: %s"
+msgstr ""
+
+#. translators: %d number of further missing fields
+#: inc/assets.php:61
+#, php-format
+msgid "+%d more"
+msgstr ""
+
+#: inc/assets.php:62
+msgid "accept the terms"
+msgstr ""
+
+#: inc/assets.php:63
+msgid "Accept the terms and conditions to continue."
+msgstr ""
+
+#: inc/assets.php:64
+msgid "a payment method"
+msgstr ""
+
+#: inc/customizer.php:16
+msgid "Vela Storefront"
+msgstr ""
+
+#: inc/customizer.php:23
+msgid "Announcement bar"
+msgstr ""
+
+#: inc/customizer.php:25
+msgid "Show announcement bar"
+msgstr ""
+
+#: inc/customizer.php:26
+msgid "Label"
+msgstr ""
+
+#: inc/customizer.php:27
+msgid "Highlight"
+msgstr ""
+
+#: inc/customizer.php:28
+msgid "Extra message ({threshold} = free shipping amount)"
+msgstr ""
+
+#: inc/customizer.php:29
+#: woocommerce/cart/cart.php:91
+#: woocommerce/checkout/form-checkout.php:79
+#: woocommerce/checkout/form-checkout.php:81
+msgid "Promo code"
+msgstr ""
+
+#: inc/customizer.php:30
+msgid "Link text"
+msgstr ""
+
+#: inc/customizer.php:31
+msgid "Link URL"
+msgstr ""
+
+#: inc/customizer.php:35
+msgid "Brand & footer"
+msgstr ""
+
+#: inc/customizer.php:37
+msgid "Logo tagline"
+msgstr ""
+
+#: inc/customizer.php:38
+msgid "Footer description"
+msgstr ""
+
+#: inc/customizer.php:39
+msgid "Copyright ({year}, {site})"
+msgstr ""
+
+#: inc/customizer.php:43
+msgid "Store promises"
+msgstr ""
+
+#: inc/customizer.php:45
+msgid "Free shipping threshold (used when Vela Store Setup is not active)"
+msgstr ""
+
+#: inc/customizer.php:46
+msgid "Promise 1 title"
+msgstr ""
+
+#: inc/customizer.php:47
+msgid "Promise 1 text"
+msgstr ""
+
+#: inc/customizer.php:48
+msgid "Promise 2 title"
+msgstr ""
+
+#: inc/customizer.php:49
+msgid "Promise 2 text"
+msgstr ""
+
+#: inc/customizer.php:50
+msgid "Promise 3 title"
+msgstr ""
+
+#: inc/customizer.php:51
+msgid "Promise 3 text"
+msgstr ""
+
+#: inc/customizer.php:52
+msgid "Promise 4 title"
+msgstr ""
+
+#: inc/customizer.php:53
+msgid "Promise 4 text"
+msgstr ""
+
+#: inc/customizer.php:54
+msgid "Product page guarantee 1"
+msgstr ""
+
+#: inc/customizer.php:55
+msgid "Product page guarantee 2"
+msgstr ""
+
+#: inc/customizer.php:56
+msgid "Shipping & warranty tab"
+msgstr ""
+
+#: inc/customizer.php:60
+msgid "Home: hero slider"
+msgstr ""
+
+#: inc/customizer.php:64
+msgid "Home: sections"
+msgstr ""
+
+#: inc/customizer.php:66
+msgid "Quick card A kicker"
+msgstr ""
+
+#: inc/customizer.php:67
+msgid "Quick card A title"
+msgstr ""
+
+#: inc/customizer.php:68
+msgid "Quick card A link"
+msgstr ""
+
+#: inc/customizer.php:69
+msgid "Quick card B kicker"
+msgstr ""
+
+#: inc/customizer.php:70
+msgid "Quick card B title"
+msgstr ""
+
+#: inc/customizer.php:71
+msgid "Quick card B link"
+msgstr ""
+
+#: inc/customizer.php:72
+msgid "Categories title"
+msgstr ""
+
+#: inc/customizer.php:73
+msgid "Categories subtitle"
+msgstr ""
+
+#: inc/customizer.php:74
+msgid "Deals title"
+msgstr ""
+
+#: inc/customizer.php:75
+msgid "Trending title"
+msgstr ""
+
+#: inc/customizer.php:76
+msgid "Trending subtitle"
+msgstr ""
+
+#: inc/customizer.php:77
+msgid "Bundle banner badge"
+msgstr ""
+
+#: inc/customizer.php:78
+msgid "Bundle banner title"
+msgstr ""
+
+#: inc/customizer.php:79
+msgid "Bundle banner text"
+msgstr ""
+
+#: inc/customizer.php:80
+msgid "Bundle banner button"
+msgstr ""
+
+#: inc/customizer.php:81
+msgid "Bundle banner link (blank = shop)"
+msgstr ""
+
+#: inc/customizer.php:82
+msgid "Bundle banner image"
+msgstr ""
+
+#: inc/customizer.php:83
+msgid "Member banner badge"
+msgstr ""
+
+#: inc/customizer.php:84
+msgid "Member banner title"
+msgstr ""
+
+#: inc/customizer.php:85
+msgid "Member banner text"
+msgstr ""
+
+#: inc/customizer.php:86
+msgid "Member promo code"
+msgstr ""
+
+#: inc/customizer.php:87
+msgid "Member banner button"
+msgstr ""
+
+#: inc/customizer.php:88
+msgid "Member banner link (blank = sign up)"
+msgstr ""
+
+#: inc/customizer.php:89
+msgid "Reviews title"
+msgstr ""
+
+#: inc/customizer.php:93
+msgid "Home: FAQ"
+msgstr ""
+
+#: inc/customizer.php:95
+msgid "FAQ title"
+msgstr ""
+
+#: inc/customizer.php:96
+msgid "FAQ subtitle"
+msgstr ""
+
+#: inc/customizer.php:100
+msgid "Sign-in screen"
+msgstr ""
+
+#: inc/customizer.php:102
+msgid "Kicker"
+msgstr ""
+
+#: inc/customizer.php:103
+msgid "Headline"
+msgstr ""
+
+#: inc/customizer.php:104
+msgid "Headline accent"
+msgstr ""
+
+#: inc/customizer.php:105
+msgid "Supporting text"
+msgstr ""
+
+#. translators: %d slide number
+#: inc/customizer.php:112
+#, php-format
+msgid "Slide %d"
+msgstr ""
+
+#: inc/customizer.php:113
+msgid "badge"
+msgstr ""
+
+#: inc/customizer.php:114
+msgid "title"
+msgstr ""
+
+#: inc/customizer.php:115
+msgid "text"
+msgstr ""
+
+#: inc/customizer.php:116
+msgid "button label"
+msgstr ""
+
+#: inc/customizer.php:117
+msgid "button link"
+msgstr ""
+
+#: inc/customizer.php:118
+msgid "image"
+msgstr ""
+
+#. translators: %d question number
+#: inc/customizer.php:122
+#, php-format
+msgid "Question %d"
+msgstr ""
+
+#. translators: %d answer number
+#: inc/customizer.php:124
+#, php-format
+msgid "Answer %d"
+msgstr ""
+
+#: inc/defaults.php:25
+msgid "Seasonal Sale:"
+msgstr ""
+
+#: inc/defaults.php:26
+msgid "Up to 35% off curated essentials"
+msgstr ""
+
+#: inc/defaults.php:27
+msgid "Free express shipping over {threshold}"
+msgstr ""
+
+#: inc/defaults.php:29
+msgid "Shop Deals"
+msgstr ""
+
+#: inc/defaults.php:33
+msgid "Storefront"
+msgstr ""
+
+#: inc/defaults.php:34
+msgid "A modular storefront built for modern brands—combining vibrant gradient highlights with crisp product presentation."
+msgstr ""
+
+#: inc/defaults.php:35
+msgid "© {year} {site}. All rights reserved."
+msgstr ""
+
+#: inc/defaults.php:39
+msgid "Free Shipping"
+msgstr ""
+
+#: inc/defaults.php:40
+msgid "On orders over {threshold}"
+msgstr ""
+
+#: inc/defaults.php:41
+msgid "Secure Checkout"
+msgstr ""
+
+#: inc/defaults.php:42
+msgid "Encrypted payments"
+msgstr ""
+
+#: inc/defaults.php:43
+msgid "30-Day Returns"
+msgstr ""
+
+#: inc/defaults.php:44
+msgid "Hassle-free exchanges"
+msgstr ""
+
+#: inc/defaults.php:45
+msgid "24/7 Support"
+msgstr ""
+
+#: inc/defaults.php:46
+msgid "Dedicated specialists"
+msgstr ""
+
+#: inc/defaults.php:47
+msgid "Free express delivery on orders over {threshold}"
+msgstr ""
+
+#: inc/defaults.php:48
+msgid "30-day risk-free returns & 2-year warranty"
+msgstr ""
+
+#: inc/defaults.php:49
+msgid "Orders placed before 2:00 PM ship the same business day via insured express courier. Every order includes a 30-day prepaid return window and a full 2-year hardware warranty."
+msgstr ""
+
+#: inc/defaults.php:52
+msgid "New Season Collection"
+msgstr ""
+
+#: inc/defaults.php:53
+msgid "Curated essentials for every space"
+msgstr ""
+
+#: inc/defaults.php:54
+msgid "Modular audio, architectural home objects, and everyday carry designed for modern living."
+msgstr ""
+
+#: inc/defaults.php:55
+msgid "Shop Collection"
+msgstr ""
+
+#: inc/defaults.php:58
+msgid "Smart Home Event · Save 25%"
+msgstr ""
+
+#: inc/defaults.php:59
+msgid "Elevate your kitchen and living room"
+msgstr ""
+
+#: inc/defaults.php:60
+msgid "Brushed-steel espresso makers, ambient lighting, and connected speakers engineered for daily rituals."
+msgstr ""
+
+#: inc/defaults.php:61
+msgid "Shop Home Deals"
+msgstr ""
+
+#: inc/defaults.php:64
+msgid "Workspace & Carry Drop"
+msgstr ""
+
+#: inc/defaults.php:65
+msgid "Precision gear built for focus anywhere"
+msgstr ""
+
+#: inc/defaults.php:66
+msgid "Pair anodized mechanical keyboards, commuter packs, and noise-isolating earbuds with bundle savings."
+msgstr ""
+
+#: inc/defaults.php:67
+msgid "Build Your Kit"
+msgstr ""
+
+#: inc/defaults.php:72
+msgid "Up to 30% Off"
+msgstr ""
+
+#: inc/defaults.php:73
+#: inc/menus.php:92
+msgid "Flash Deals"
+msgstr ""
+
+#: inc/defaults.php:75
+msgid "Save 25%"
+msgstr ""
+
+#: inc/defaults.php:76
+msgid "Daily Kits"
+msgstr ""
+
+#: inc/defaults.php:80
+msgid "Shop by Category"
+msgstr ""
+
+#: inc/defaults.php:81
+msgid "Browse departments or filter the catalog below"
+msgstr ""
+
+#: inc/defaults.php:82
+msgid "Weekly Flash Deals"
+msgstr ""
+
+#: inc/defaults.php:83
+msgid "Trending Products"
+msgstr ""
+
+#: inc/defaults.php:84
+msgid "Top-rated picks ready for same-day dispatch"
+msgstr ""
+
+#: inc/defaults.php:85
+msgid "Trusted by Everyday Buyers"
+msgstr ""
+
+#: inc/defaults.php:86
+msgid "Frequently Asked Questions"
+msgstr ""
+
+#: inc/defaults.php:87
+msgid "Quick answers on shipping, returns, and warranty coverage"
+msgstr ""
+
+#: inc/defaults.php:89
+msgid "Bundle & Save"
+msgstr ""
+
+#: inc/defaults.php:90
+msgid "Build your daily kit and save 25%"
+msgstr ""
+
+#: inc/defaults.php:91
+msgid "Combine any two or more essentials across departments for instant bundle pricing."
+msgstr ""
+
+#: inc/defaults.php:92
+msgid "Explore Bundles"
+msgstr ""
+
+#: inc/defaults.php:95
+msgid "Members Exclusive"
+msgstr ""
+
+#: inc/defaults.php:96
+msgid "Extra 15% off your first order"
+msgstr ""
+
+#: inc/defaults.php:97
+msgid "Unlock early access to limited drops, priority dispatch, and extended 2-year coverage."
+msgstr ""
+
+#: inc/defaults.php:99
+msgid "Redeem Now"
+msgstr ""
+
+#: inc/defaults.php:102
+msgid "How fast do orders ship?"
+msgstr ""
+
+#: inc/defaults.php:103
+msgid "Orders placed before 2:00 PM ship the same business day. Express delivery arrives in 1–2 business days and is free on orders over {threshold}."
+msgstr ""
+
+#: inc/defaults.php:104
+msgid "What is your 30-day return policy?"
+msgstr ""
+
+#: inc/defaults.php:105
+msgid "You can return or exchange any unused item within 30 days of delivery with a prepaid return label—no restocking fees."
+msgstr ""
+
+#: inc/defaults.php:106
+msgid "Do bundle discounts apply automatically?"
+msgstr ""
+
+#: inc/defaults.php:107
+msgid "Yes. Add any two or more eligible products to your cart and the bundle discount is calculated automatically before checkout."
+msgstr ""
+
+#: inc/defaults.php:112
+msgid "V E L A · S T O R E"
+msgstr ""
+
+#: inc/defaults.php:113
+msgid "Curate, collect and shop"
+msgstr ""
+
+#: inc/defaults.php:114
+msgid "timeless everyday essentials"
+msgstr ""
+
+#: inc/defaults.php:115
+msgid "Your unified member portal for fast checkout, live order tracking, and early access to seasonal releases."
+msgstr ""
+
+#: inc/menus.php:84
+msgid "Home"
+msgstr ""
+
+#: inc/menus.php:85
+msgid "Deals"
+msgstr ""
+
+#: inc/menus.php:86
+#: template-parts/footer/site-footer.php:38
+msgid "Shop"
+msgstr ""
+
+#: inc/menus.php:87
+#: inc/menus.php:91
+msgid "Trending"
+msgstr ""
+
+#: inc/menus.php:93
+msgid "All Products"
+msgstr ""
+
+#: inc/menus.php:94
+msgid "Bundle Offers"
+msgstr ""
+
+#: inc/menus.php:98
+msgid "FAQ"
+msgstr ""
+
+#: inc/menus.php:99
+msgid "My Account"
+msgstr ""
+
+#: inc/menus.php:105
+msgid "Privacy"
+msgstr ""
+
+#: inc/menus.php:109
+msgid "Terms"
+msgstr ""
+
+#. translators: %s site name
+#: inc/seo.php:51
+#, php-format
+msgid "Shop the full %s catalog."
+msgstr ""
+
+#: inc/setup.php:38
+msgid "Primary"
+msgstr ""
+
+#: inc/setup.php:39
+msgid "Primary container"
+msgstr ""
+
+#: inc/setup.php:40
+msgid "Secondary"
+msgstr ""
+
+#: inc/setup.php:41
+msgid "On surface"
+msgstr ""
+
+#: inc/setup.php:42
+msgid "On surface variant"
+msgstr ""
+
+#: inc/setup.php:43
+msgid "Surface low"
+msgstr ""
+
+#: inc/setup.php:44
+msgid "White"
+msgstr ""
+
+#: inc/setup.php:67
+msgid "Primary navigation"
+msgstr ""
+
+#: inc/setup.php:68
+msgid "Footer: Shop"
+msgstr ""
+
+#: inc/setup.php:69
+msgid "Footer: Support"
+msgstr ""
+
+#: inc/setup.php:70
+msgid "Footer: Legal"
+msgstr ""
+
+#: inc/setup.php:94
+msgid "Blog sidebar"
+msgstr ""
+
+#. translators: %s rating
+#: inc/template-tags.php:120
+#, php-format
+msgid "Rated %s out of 5"
+msgstr ""
+
+#: inc/template-tags.php:143
+#: woocommerce/loop/pagination.php:26
+msgid "Previous page"
+msgstr ""
+
+#: inc/template-tags.php:144
+#: woocommerce/loop/pagination.php:27
+msgid "Next page"
+msgstr ""
+
+#: inc/template-tags.php:150
+msgid "Pagination"
+msgstr ""
+
+#: inc/woocommerce-account.php:17
+#: woocommerce/myaccount/orders.php:13
+msgid "Order History"
+msgstr ""
+
+#: inc/woocommerce-account.php:19
+#: woocommerce/myaccount/my-account.php:50
+msgid "Saved Items"
+msgstr ""
+
+#: inc/woocommerce-account.php:22
+msgid "Saved Addresses"
+msgstr ""
+
+#: inc/woocommerce-account.php:25
+msgid "Payment Methods"
+msgstr ""
+
+#: inc/woocommerce-account.php:28
+msgid "Downloads"
+msgstr ""
+
+#: inc/woocommerce-account.php:36
+msgid "Preferences"
+msgstr ""
+
+#: inc/woocommerce-account.php:37
+msgid "Sign Out"
+msgstr ""
+
+#: inc/woocommerce-account.php:157
+msgid "In Progress"
+msgstr ""
+
+#: inc/woocommerce-account.php:157
+msgid "Delivered"
+msgstr ""
+
+#: inc/woocommerce-account.php:171
+msgid "No orders yet"
+msgstr ""
+
+#: inc/woocommerce-account.php:172
+msgid "When you place an order it will appear here with live status and receipts."
+msgstr ""
+
+#. translators: %s order number
+#: inc/woocommerce-account.php:203
+#: template-parts/header/focused.php:33
+#, php-format
+msgid "Order #%s"
+msgstr ""
+
+#. translators: %s date
+#: inc/woocommerce-account.php:212
+#, php-format
+msgid "Delivered %s"
+msgstr ""
+
+#. translators: %s date
+#: inc/woocommerce-account.php:215
+#, php-format
+msgid "Placed %s"
+msgstr ""
+
+#. translators: %d items
+#: inc/woocommerce-account.php:243
+#, php-format
+msgid "%d Item"
+msgid_plural "%d Items"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s total
+#: inc/woocommerce-account.php:253
+#, php-format
+msgid "Total Paid: %s"
+msgstr ""
+
+#: inc/woocommerce-account.php:264
+msgid "View Receipt"
+msgstr ""
+
+#: inc/woocommerce-account.php:271
+msgid "Buy Again"
+msgstr ""
+
+#: inc/woocommerce-account.php:289
+msgid "First name"
+msgstr ""
+
+#. translators: %d item count
+#: inc/woocommerce-cart.php:20
+#, php-format
+msgid "%d item in cart"
+msgid_plural "%d items in cart"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/woocommerce-cart.php:68
+msgid "Qty 1"
+msgstr ""
+
+#. translators: %s product name
+#: inc/woocommerce-cart.php:72
+#, php-format
+msgid "Quantity for %s"
+msgstr ""
+
+#. translators: %s product name
+#: inc/woocommerce-cart.php:73
+msgid "Decrease quantity"
+msgstr ""
+
+#: inc/woocommerce-cart.php:75
+msgid "Increase quantity"
+msgstr ""
+
+#: inc/woocommerce-cart.php:89
+msgid "That item is no longer in your cart."
+msgstr ""
+
+#: inc/woocommerce-catalog.php:31
+msgid "All Prices"
+msgstr ""
+
+#. translators: %s price
+#: inc/woocommerce-catalog.php:33
+#, php-format
+msgid "Under %s"
+msgstr ""
+
+#. translators: %s price
+#: inc/woocommerce-catalog.php:36
+#, php-format
+msgid "%s & Above"
+msgstr ""
+
+#: inc/woocommerce-catalog.php:180
+msgid "Featured"
+msgstr ""
+
+#: inc/woocommerce-catalog.php:181
+msgid "Best selling"
+msgstr ""
+
+#: inc/woocommerce-catalog.php:182
+msgid "Top rated"
+msgstr ""
+
+#: inc/woocommerce-catalog.php:183
+msgid "Newest"
+msgstr ""
+
+#: inc/woocommerce-catalog.php:184
+msgid "Price: low to high"
+msgstr ""
+
+#: inc/woocommerce-catalog.php:185
+msgid "Price: high to low"
+msgstr ""
+
+#: inc/woocommerce-checkout.php:94
+msgid "Checkout steps"
+msgstr ""
+
+#. translators: %d item count
+#: inc/woocommerce-checkout.php:99
+#, php-format
+msgid "1. Cart (%d)"
+msgstr ""
+
+#: inc/woocommerce-checkout.php:104
+msgid "2. Shipping"
+msgstr ""
+
+#: inc/woocommerce-checkout.php:107
+msgid "2. Details"
+msgstr ""
+
+#: inc/woocommerce-checkout.php:110
+msgid "3. Payment"
+msgstr ""
+
+#: inc/woocommerce-checkout.php:124
+#: woocommerce/checkout/form-checkout.php:32
+msgid "Shopping Cart"
+msgstr ""
+
+#: inc/woocommerce-checkout.php:127
+msgid "Free express shipping unlocked"
+msgstr ""
+
+#. translators: %s amount
+#: inc/woocommerce-checkout.php:132
+#, php-format
+msgid "Add %s for free express shipping"
+msgstr ""
+
+#. translators: %s product
+#: inc/woocommerce-checkout.php:162
+#, php-format
+msgid "Remove %s"
+msgstr ""
+
+#: inc/woocommerce-checkout.php:183
+msgid "Delivery Method"
+msgstr ""
+
+#. translators: %d package number
+#: inc/woocommerce-checkout.php:192
+#, php-format
+msgid "Shipment %d"
+msgstr ""
+
+#: inc/woocommerce-checkout.php:198
+msgid "No delivery options are available for this address yet. Please double-check it or contact us."
+msgstr ""
+
+#: inc/woocommerce-checkout.php:199
+msgid "Enter your address to see delivery options."
+msgstr ""
+
+#: inc/woocommerce-checkout.php:208
+#: woocommerce/checkout/review-order.php:51
+#: woocommerce/checkout/thankyou.php:165
+#: woocommerce/checkout/thankyou.php:189
+msgid "Free"
+msgstr ""
+
+#. translators: %s code
+#: inc/woocommerce-checkout.php:242
+#, php-format
+msgid "Remove promo code %s"
+msgstr ""
+
+#: inc/woocommerce-checkout.php:266
+msgid "Confirm Order"
+msgstr ""
+
+#: inc/woocommerce-checkout.php:270
+msgid "Place Order"
+msgstr ""
+
+#. translators: %s order total
+#: inc/woocommerce-checkout.php:275
+#, php-format
+msgid "Pay %s"
+msgstr ""
+
+#: inc/woocommerce-checkout.php:325
+msgid "Collect from our studio"
+msgstr ""
+
+#: inc/woocommerce-checkout.php:327
+msgid "1–2 business days"
+msgstr ""
+
+#: inc/woocommerce-product.php:26
+msgid "Add to Cart"
+msgstr ""
+
+#: inc/woocommerce-product.php:39
+msgid "Description"
+msgstr ""
+
+#: inc/woocommerce-product.php:45
+msgid "Specifications"
+msgstr ""
+
+#: inc/woocommerce-product.php:50
+msgid "Shipping & Warranty"
+msgstr ""
+
+#. translators: %d review count
+#: inc/woocommerce-product.php:57
+#, php-format
+msgid "Customer Reviews (%d)"
+msgstr ""
+
+#: inc/woocommerce-product.php:78
+msgid "Product Overview"
+msgstr ""
+
+#: inc/woocommerce-product.php:110
+msgid "What’s in the Box"
+msgstr ""
+
+#. translators: %d item count
+#: inc/woocommerce-product.php:114
+#, php-format
+msgid "%d item"
+msgid_plural "%d items"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/woocommerce-product.php:148
+msgid "Weight"
+msgstr ""
+
+#: inc/woocommerce-product.php:151
+msgid "Dimensions"
+msgstr ""
+
+#: inc/woocommerce-product.php:168
+msgid "No specifications listed yet."
+msgstr ""
+
+#: inc/woocommerce-product.php:222
+msgid "Out of stock"
+msgstr ""
+
+#: inc/woocommerce-product.php:225
+msgid "Available on backorder"
+msgstr ""
+
+#: inc/woocommerce-product.php:231
+#, php-format
+msgid "Only %d left · Ships today"
+msgstr ""
+
+#: inc/woocommerce-product.php:232
+msgid "In stock · Ships today"
+msgstr ""
+
+#: inc/woocommerce-product.php:255
+msgid "This product cannot be purchased."
+msgstr ""
+
+#: inc/woocommerce-product.php:264
+msgid "Could not add this item to your cart."
+msgstr ""
+
+#: inc/woocommerce-product.php:311
+msgid "Your review is awaiting approval."
+msgstr ""
+
+#: inc/woocommerce-product.php:317
+#: template-parts/home/reviews.php:66
+msgid "Verified Buyer"
+msgstr ""
+
+#: inc/woocommerce.php:22
+msgid "Breadcrumb"
+msgstr ""
+
+#: inc/woocommerce.php:26
+msgctxt "breadcrumb"
+msgid "Home"
+msgstr ""
+
+#. translators: %d percent
+#: inc/woocommerce.php:137
+#, php-format
+msgid "Save %d%%"
+msgstr ""
+
+#: inc/woocommerce.php:172
+msgid "Sale price:"
+msgstr ""
+
+#: inc/woocommerce.php:174
+msgid "Original price:"
+msgstr ""
+
+#. translators: %s product name
+#: inc/woocommerce.php:201
+#: inc/woocommerce.php:205
+#, php-format
+msgid "Save %s to wishlist"
+msgstr ""
+
+#. translators: %s product name
+#: inc/woocommerce.php:203
+#: inc/woocommerce.php:205
+#, php-format
+msgid "Remove %s from wishlist"
+msgstr ""
+
+#: inc/woocommerce.php:226
+#, php-format
+msgid "Add %s to cart"
+msgstr ""
+
+#: inc/woocommerce.php:228
+#, php-format
+msgid "Choose options for %s"
+msgstr ""
+
+#: inc/woocommerce.php:228
+#, php-format
+msgid "View %s (out of stock)"
+msgstr ""
+
+#: inc/woocommerce.php:232
+msgid "Claim Deal"
+msgstr ""
+
+#: inc/woocommerce.php:232
+msgid "View Deal"
+msgstr ""
+
+#. translators: %s query
+#: index.php:18
+#, php-format
+msgid "Search results for “%s”"
+msgstr ""
+
+#: index.php:24
+msgid "Journal"
+msgstr ""
+
+#: index.php:60
+msgid "Nothing found. Try another search."
+msgstr ""
+
+#: page.php:45
+msgid "Page sections"
+msgstr ""
+
+#: single.php:32
+msgid "Previous"
+msgstr ""
+
+#: single.php:33
+msgid "Next"
+msgstr ""
+
+#: template-parts/auth-showcase.php:10
+msgid "About membership"
+msgstr ""
+
+#. translators: %s site name
+#: template-parts/auth-showcase.php:20
+#, php-format
+msgid "— with %s."
+msgstr ""
+
+#: template-parts/auth-showcase.php:24
+msgid "Membership steps"
+msgstr ""
+
+#: template-parts/auth-showcase.php:25
+msgid "DISCOVER"
+msgstr ""
+
+#: template-parts/auth-showcase.php:27
+msgid "COLLECT"
+msgstr ""
+
+#: template-parts/auth-showcase.php:29
+msgid "ENJOY"
+msgstr ""
+
+#: template-parts/cart-drawer.php:17
+#: woocommerce/cart/cart.php:14
+msgid "Your Cart"
+msgstr ""
+
+#: template-parts/cart-drawer.php:21
+msgid "Close cart"
+msgstr ""
+
+#: template-parts/footer/site-footer.php:22
+msgid "Site footer"
+msgstr ""
+
+#: template-parts/footer/site-footer.php:43
+msgid "Support"
+msgstr ""
+
+#: template-parts/footer/site-footer.php:49
+msgid "Stay Updated"
+msgstr ""
+
+#: template-parts/footer/site-footer.php:50
+msgid "Get early access to new drops and seasonal releases."
+msgstr ""
+
+#: template-parts/header/announcement.php:23
+msgid "Store announcement"
+msgstr ""
+
+#: template-parts/header/announcement.php:31
+msgid "Use code"
+msgstr ""
+
+#: template-parts/header/focused.php:21
+#: woocommerce/cart/mini-cart.php:166
+#: woocommerce/checkout/thankyou.php:20
+#: woocommerce/checkout/thankyou.php:201
+msgid "Continue Shopping"
+msgstr ""
+
+#: template-parts/header/focused.php:37
+msgid "Encrypted Checkout"
+msgstr ""
+
+#: template-parts/header/mobile-nav.php:14
+msgid "Menu"
+msgstr ""
+
+#: template-parts/header/mobile-nav.php:16
+msgid "Close menu"
+msgstr ""
+
+#: template-parts/header/mobile-nav.php:21
+msgid "Mobile"
+msgstr ""
+
+#: template-parts/header/mobile-nav.php:26
+#: template-parts/header/site-header.php:32
+msgid "My account"
+msgstr ""
+
+#: template-parts/header/mobile-nav.php:26
+msgid "Sign in / Create account"
+msgstr ""
+
+#: template-parts/header/mobile-nav.php:27
+msgid "Your cart"
+msgstr ""
+
+#: template-parts/header/search.php:15
+msgid "Search products"
+msgstr ""
+
+#: template-parts/header/search.php:16
+msgid "Search products, brands…"
+msgstr ""
+
+#: template-parts/header/site-header.php:18
+msgid "Open menu"
+msgstr ""
+
+#: template-parts/header/site-header.php:21
+msgid "Main"
+msgstr ""
+
+#: template-parts/header/site-header.php:32
+msgid "Sign in"
+msgstr ""
+
+#: template-parts/header/site-header.php:38
+msgid "Cart"
+msgstr ""
+
+#: template-parts/home/categories.php:19
+msgid "View All Departments"
+msgstr ""
+
+#. translators: %s count
+#: template-parts/home/categories.php:47
+#, php-format
+msgid "%s item"
+msgid_plural "%s items"
+msgstr[0] ""
+msgstr[1] ""
+
+#: template-parts/home/deals.php:42
+msgid "Limited Time"
+msgstr ""
+
+#. translators: %s date
+#: template-parts/home/deals.php:47
+#, php-format
+msgid "Ends %s"
+msgstr ""
+
+#: template-parts/home/deals.php:54
+msgid "See All Offers"
+msgstr ""
+
+#: template-parts/home/hero.php:47
+msgid "Featured promotions"
+msgstr ""
+
+#. translators: 1: n 2: total
+#: template-parts/home/hero.php:51
+#, php-format
+msgid "%1$d of %2$d"
+msgstr ""
+
+#: template-parts/home/hero.php:110
+msgid "Explore"
+msgstr ""
+
+#: template-parts/home/hero.php:120
+msgid "Previous slide"
+msgstr ""
+
+#. translators: 1: number 2: title
+#: template-parts/home/hero.php:125
+#, php-format
+msgid "Show slide %1$d: %2$s"
+msgstr ""
+
+#: template-parts/home/hero.php:130
+msgid "Next slide"
+msgstr ""
+
+#: template-parts/home/promos.php:20
+msgid "Bundles and member offers"
+msgstr ""
+
+#: template-parts/home/promos.php:49
+msgid "Copied!"
+msgstr ""
+
+#: template-parts/home/promos.php:50
+msgid "copy code"
+msgstr ""
+
+#. translators: 1: average 2: count
+#: template-parts/home/reviews.php:48
+#, php-format
+msgid "%1$s / 5 average across %2$s review"
+msgid_plural "%1$s / 5 average across %2$s reviews"
+msgstr[0] ""
+msgstr[1] ""
+
+#: template-parts/home/trending.php:42
+msgid "Filter trending products"
+msgstr ""
+
+#: template-parts/home/trending.php:43
+msgid "All Picks"
+msgstr ""
+
+#: template-parts/home/trending.php:57
+#: woocommerce/loop/no-products-found.php:15
+msgid "Browse All"
+msgstr ""
+
+#: template-parts/home/trust.php:22
+msgid "Store guarantees"
+msgstr ""
+
+#: template-parts/locale-switcher.php:32
+msgid "Currency"
+msgstr ""
+
+#: template-parts/locale-switcher.php:32
+msgid "Language"
+msgstr ""
+
+#. translators: %s search query
+#: woocommerce/archive-product.php:22
+#, php-format
+msgid "Results for “%s”"
+msgstr ""
+
+#: woocommerce/archive-product.php:60
+msgid "Departments"
+msgstr ""
+
+#: woocommerce/archive-product.php:61
+msgid "Department:"
+msgstr ""
+
+#. translators: %s count
+#: woocommerce/archive-product.php:65
+#, php-format
+msgid "All (%s)"
+msgstr ""
+
+#: woocommerce/archive-product.php:80
+#: woocommerce/archive-product.php:84
+msgid "Filters"
+msgstr ""
+
+#: woocommerce/archive-product.php:81
+msgid "active"
+msgstr ""
+
+#: woocommerce/archive-product.php:86
+msgid "Reset all"
+msgstr ""
+
+#: woocommerce/archive-product.php:100
+msgid "Price Range"
+msgstr ""
+
+#: woocommerce/archive-product.php:109
+msgid "Offers"
+msgstr ""
+
+#: woocommerce/archive-product.php:112
+msgid "On Sale Only"
+msgstr ""
+
+#: woocommerce/archive-product.php:117
+msgid "Rated 4 stars & above"
+msgstr ""
+
+#: woocommerce/archive-product.php:121
+msgid "Apply filters"
+msgstr ""
+
+#: woocommerce/archive-product.php:127
+msgid "View Cart"
+msgstr ""
+
+#: woocommerce/archive-product.php:133
+msgid "Products"
+msgstr ""
+
+#: woocommerce/cart/cart-empty.php:15
+#: woocommerce/cart/mini-cart.php:17
+msgid "Your cart is empty"
+msgstr ""
+
+#: woocommerce/cart/cart-empty.php:16
+msgid "Browse curated essentials, flash deals and bundles — your picks will show up here."
+msgstr ""
+
+#: woocommerce/cart/cart-empty.php:18
+#: woocommerce/cart/mini-cart.php:19
+msgid "Start Shopping"
+msgstr ""
+
+#: woocommerce/cart/cart-totals.php:13
+#: woocommerce/checkout/form-checkout.php:75
+msgid "Order Summary"
+msgstr ""
+
+#: woocommerce/cart/cart.php:92
+#: woocommerce/checkout/form-checkout.php:82
+msgid "Apply"
+msgstr ""
+
+#: woocommerce/cart/cart.php:96
+msgid "Update cart"
+msgstr ""
+
+#: woocommerce/cart/mini-cart.php:18
+msgid "Browse curated essentials and add your favorites here."
+msgstr ""
+
+#: woocommerce/cart/mini-cart.php:36
+msgid "Free Express Shipping Unlocked!"
+msgstr ""
+
+#. translators: %s amount remaining
+#: woocommerce/cart/mini-cart.php:39
+#, php-format
+msgid "You’re %s away from free express shipping"
+msgstr ""
+
+#: woocommerce/cart/mini-cart.php:45
+msgid "Progress towards free shipping"
+msgstr ""
+
+#. translators: %s product name
+#: woocommerce/cart/mini-cart.php:87
+#, php-format
+msgid "Remove %s from cart"
+msgstr ""
+
+#. translators: %s product name
+#: woocommerce/cart/mini-cart.php:92
+#, php-format
+msgid "“%s” has been removed from your cart"
+msgstr ""
+
+#. translators: %s product name
+#: woocommerce/cart/mini-cart.php:124
+#, php-format
+msgid "Pairs with %s"
+msgstr ""
+
+#: woocommerce/cart/mini-cart.php:130
+msgid "Add"
+msgstr ""
+
+#: woocommerce/cart/mini-cart.php:132
+msgid "View"
+msgstr ""
+
+#. translators: %s coupon code
+#: woocommerce/cart/mini-cart.php:144
+#, php-format
+msgid "Promo %s applied"
+msgstr ""
+
+#: woocommerce/cart/mini-cart.php:154
+msgid "Estimated Total"
+msgstr ""
+
+#: woocommerce/cart/mini-cart.php:162
+msgid "Shipping and taxes calculated at checkout."
+msgstr ""
+
+#: woocommerce/cart/mini-cart.php:164
+#: woocommerce/cart/proceed-to-checkout-button.php:12
+msgid "Proceed to Checkout"
+msgstr ""
+
+#: woocommerce/cart/mini-cart.php:167
+msgid "View full cart"
+msgstr ""
+
+#: woocommerce/checkout/form-billing.php:38
+msgid "Create an account for faster checkout and order tracking"
+msgstr ""
+
+#: woocommerce/checkout/form-checkout.php:15
+msgid "Your Cart & Checkout"
+msgstr ""
+
+#: woocommerce/checkout/form-checkout.php:46
+msgid "Shipping Details"
+msgstr ""
+
+#: woocommerce/checkout/form-checkout.php:46
+msgid "Your Details"
+msgstr ""
+
+#: woocommerce/checkout/form-checkout.php:47
+msgid "Step 2 of 3"
+msgstr ""
+
+#: woocommerce/checkout/form-checkout.php:60
+#: woocommerce/checkout/thankyou.php:162
+msgid "Payment Method"
+msgstr ""
+
+#: woocommerce/checkout/form-checkout.php:61
+msgid "Step 3 of 3"
+msgstr ""
+
+#: woocommerce/checkout/form-checkout.php:64
+msgid "Express checkout"
+msgstr ""
+
+#: woocommerce/checkout/form-checkout.php:66
+msgid "or choose a payment method"
+msgstr ""
+
+#: woocommerce/checkout/form-checkout.php:98
+msgid "256-bit SSL"
+msgstr ""
+
+#: woocommerce/checkout/form-checkout.php:99
+msgid "30-day returns"
+msgstr ""
+
+#: woocommerce/checkout/form-shipping.php:41
+msgid "Add delivery notes (optional)"
+msgstr ""
+
+#: woocommerce/checkout/payment.php:31
+msgid "No payment is required for this order."
+msgstr ""
+
+#: woocommerce/checkout/review-order.php:12
+#: woocommerce/checkout/thankyou.php:174
+msgid "Order totals"
+msgstr ""
+
+#. translators: 1: code 2: amount
+#: woocommerce/checkout/review-order.php:29
+#, php-format
+msgid "Promo (%1$s%2$s)"
+msgstr ""
+
+#: woocommerce/checkout/review-order.php:49
+msgid "Calculated next"
+msgstr ""
+
+#: woocommerce/checkout/thankyou.php:32
+msgid "Payment didn’t go through"
+msgstr ""
+
+#. translators: %s first name
+#: woocommerce/checkout/thankyou.php:71
+#, php-format
+msgid "Thank you, %s — your order is confirmed!"
+msgstr ""
+
+#: woocommerce/checkout/thankyou.php:73
+msgid "Thank you — your order is confirmed!"
+msgstr ""
+
+#. translators: %s email
+#: woocommerce/checkout/thankyou.php:81
+#, php-format
+msgid "We’ve sent your receipt and tracking link to %s."
+msgstr ""
+
+#: woocommerce/checkout/thankyou.php:86
+msgid "Order progress"
+msgstr ""
+
+#: woocommerce/checkout/thankyou.php:88
+msgid "Order Confirmed"
+msgstr ""
+
+#: woocommerce/checkout/thankyou.php:92
+msgid "Awaiting Payment"
+msgstr ""
+
+#: woocommerce/checkout/thankyou.php:92
+msgid "Preparing Shipment"
+msgstr ""
+
+#: woocommerce/checkout/thankyou.php:93
+msgid "Ships once paid"
+msgstr ""
+
+#: woocommerce/checkout/thankyou.php:93
+msgid "Ships today"
+msgstr ""
+
+#: woocommerce/checkout/thankyou.php:96
+msgid "Ready for Pickup"
+msgstr ""
+
+#: woocommerce/checkout/thankyou.php:96
+msgid "Delivery"
+msgstr ""
+
+#. translators: 1: from date 2: to date
+#: woocommerce/checkout/thankyou.php:101
+#, php-format
+msgid "Est. %1$s – %2$s"
+msgstr ""
+
+#: woocommerce/checkout/thankyou.php:103
+msgid "We’ll email you when it’s ready"
+msgstr ""
+
+#. translators: %d item count
+#: woocommerce/checkout/thankyou.php:119
+#, php-format
+msgid "Items in Your Order (%d)"
+msgstr ""
+
+#. translators: %d quantity
+#: woocommerce/checkout/thankyou.php:147
+#, php-format
+msgid "Qty %d"
+msgstr ""
+
+#: woocommerce/checkout/thankyou.php:156
+msgid "Delivery and payment"
+msgstr ""
+
+#: woocommerce/checkout/thankyou.php:158
+msgid "Shipping Address"
+msgstr ""
+
+#: woocommerce/checkout/thankyou.php:158
+msgid "Billing Address"
+msgstr ""
+
+#: woocommerce/checkout/thankyou.php:172
+msgid "Payment Summary"
+msgstr ""
+
+#. translators: %s: coupon codes
+#: woocommerce/checkout/thankyou.php:185
+#, php-format
+msgid "Promo (%s)"
+msgstr ""
+
+#: woocommerce/checkout/thankyou.php:193
+msgid "Total Paid"
+msgstr ""
+
+#: woocommerce/checkout/thankyou.php:200
+msgid "Track Order in Account"
+msgstr ""
+
+#: woocommerce/content-product-card.php:71
+msgid "Sold out"
+msgstr ""
+
+#: woocommerce/content-product-card.php:82
+msgid "Rated"
+msgstr ""
+
+#: woocommerce/content-product-card.php:82
+msgid "out of 5"
+msgstr ""
+
+#: woocommerce/content-single-product.php:30
+msgid "Product overview"
+msgstr ""
+
+#: woocommerce/content-single-product.php:57
+msgid "Product images"
+msgstr ""
+
+#. translators: 1: image number 2: product name
+#: woocommerce/content-single-product.php:64
+#, php-format
+msgid "Image %1$d of %2$s"
+msgstr ""
+
+#. translators: %s image description
+#: woocommerce/content-single-product.php:69
+#, php-format
+msgid "Show %s"
+msgstr ""
+
+#. translators: 1: rating 2: review count
+#: woocommerce/content-single-product.php:88
+#, php-format
+msgid "%1$s (%2$s review)"
+msgid_plural "%1$s (%2$s reviews)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: woocommerce/content-single-product.php:127
+msgid "SKU:"
+msgstr ""
+
+#: woocommerce/content-single-product.php:136
+msgid "Product details"
+msgstr ""
+
+#: woocommerce/content-single-product.php:137
+msgid "Product information"
+msgstr ""
+
+#: woocommerce/content-single-product.php:164
+msgid "Frequently Paired With"
+msgstr ""
+
+#: woocommerce/content-single-product.php:165
+msgid "Browse Catalog"
+msgstr ""
+
+#: woocommerce/loop/no-products-found.php:13
+msgid "No products match these filters"
+msgstr ""
+
+#: woocommerce/loop/no-products-found.php:14
+msgid "Try a different price range, remove a filter, or browse all departments."
+msgstr ""
+
+#: woocommerce/loop/orderby.php:13
+msgid "Sort products"
+msgstr ""
+
+#. translators: %s option
+#: woocommerce/loop/orderby.php:17
+#, php-format
+msgid "Sort: %s"
+msgstr ""
+
+#: woocommerce/loop/orderby.php:23
+msgid "Sort"
+msgstr ""
+
+#: woocommerce/loop/pagination.php:34
+msgid "Product pagination"
+msgstr ""
+
+#: woocommerce/loop/result-count.php:14
+msgid "Showing 1 product"
+msgstr ""
+
+#. translators: %d total products
+#: woocommerce/loop/result-count.php:17
+#, php-format
+msgid "Showing %d product"
+msgid_plural "Showing all %d products"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: first 2: last 3: total
+#: woocommerce/loop/result-count.php:22
+#, php-format
+msgid "Showing %1$d–%2$d of %3$d products"
+msgstr ""
+
+#: woocommerce/myaccount/dashboard.php:22
+msgid "Recent orders"
+msgstr ""
+
+#: woocommerce/myaccount/dashboard.php:27
+msgid "See all orders"
+msgstr ""
+
+#: woocommerce/myaccount/form-login.php:19
+msgid "Secure Access"
+msgstr ""
+
+#: woocommerce/myaccount/form-login.php:20
+msgid "Welcome back"
+msgstr ""
+
+#: woocommerce/myaccount/form-login.php:20
+msgid "Create your account"
+msgstr ""
+
+#. translators: %s site name
+#: woocommerce/myaccount/form-login.php:24
+#, php-format
+msgid "Sign in to your %s account to manage orders and saved essentials."
+msgstr ""
+
+#: woocommerce/myaccount/form-login.php:30
+msgid "Account access"
+msgstr ""
+
+#: woocommerce/myaccount/form-login.php:31
+#: woocommerce/myaccount/form-login.php:58
+msgid "Sign In"
+msgstr ""
+
+#: woocommerce/myaccount/form-login.php:32
+#: woocommerce/myaccount/form-login.php:90
+msgid "Create Account"
+msgstr ""
+
+#: woocommerce/myaccount/form-login.php:40
+msgid "Email or username"
+msgstr ""
+
+#: woocommerce/myaccount/form-login.php:46
+msgid "Forgot password?"
+msgstr ""
+
+#: woocommerce/myaccount/form-login.php:50
+#: woocommerce/myaccount/form-login.php:82
+msgid "Show password"
+msgstr ""
+
+#: woocommerce/myaccount/form-login.php:55
+msgid "Keep me signed in"
+msgstr ""
+
+#: woocommerce/myaccount/my-account.php:18
+msgid "Your profile"
+msgstr ""
+
+#. translators: %s site name
+#: woocommerce/myaccount/my-account.php:27
+#, php-format
+msgid "%s Member"
+msgstr ""
+
+#. translators: %s year
+#: woocommerce/myaccount/my-account.php:37
+#, php-format
+msgid "Member since %s"
+msgstr ""
+
+#: woocommerce/myaccount/my-account.php:45
+msgid "Orders"
+msgstr ""
+
+#: woocommerce/myaccount/my-account.php:55
+msgid "Promo Saved"
+msgstr ""
+
+#: woocommerce/myaccount/orders.php:17
+msgid "Order pages"
+msgstr ""
+
+#. translators: %s product name
+#: woocommerce/single-product-reviews.php:26
+#, php-format
+msgid "%1$s review for %2$s"
+msgid_plural "%1$s reviews for %2$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#: woocommerce/single-product-reviews.php:28
+msgid "Reviews"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:43
+msgid "Review pages"
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:58
+msgid "There are no reviews yet. Be the first to share your thoughts."
+msgstr ""
+
+#: woocommerce/single-product-reviews.php:75
+msgid "Submit review"
+msgstr ""
